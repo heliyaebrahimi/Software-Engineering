@@ -44,6 +44,7 @@
 ## ۶. ساختار مخزن
 
 ```text
+
 Software-Engineering/
 │
 ├── README.md
@@ -59,8 +60,25 @@ Software-Engineering/
 ├── diagrams/
 │   ├── activity-diagram.md
 │   ├── use-case-diagram.md
-│   └── use-case.puml
+│   ├── use-case.puml
+│   └── use-case.png
 │
-└── design/
-    ├── modules.md
-    └── cohesion-coupling.md
+├── design/
+│   ├── modules.md
+│   └── cohesion-coupling.md
+│
+├── quality/
+│   └── sqa-review-checklist.md
+│
+├── testing/
+│   └── test-cases.md
+│
+├── scm/
+│   └── change-management.md
+│
+├── project-management/
+│   ├── risk-management.md
+│   └── estimation-schedule.md
+│
+└── final-report/
+    └── presentation.md
